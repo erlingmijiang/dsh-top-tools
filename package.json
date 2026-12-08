@@ -1,0 +1,62 @@
+{
+  "name": "dsh-top-tools",
+  "version": "1.0.0",
+  "description": "DeepSeek Harness 顶部工具台：窗口顶部常驻页签栏加工具页注册表，承载对话栏装不下的全屏功能页。",
+  "license": "MIT",
+  "type": "module",
+  "main": "index.js",
+  "author": "ELMJ <djp175@126.com>",
+  "keywords": [
+    "dsh",
+    "dsh-plugins",
+    "deepseek-harness",
+    "deepseek-harness-plugin",
+    "ui",
+    "topbar",
+    "tabs",
+    "tools"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/erlingmijiang/dsh-top-tools.git"
+  },
+  "homepage": "https://github.com/erlingmijiang/dsh-top-tools#readme",
+  "bugs": {
+    "url": "https://github.com/erlingmijiang/dsh-top-tools/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-layout"
+      ],
+      "external": [
+        "react"
+      ]
+    }
+  }
+}

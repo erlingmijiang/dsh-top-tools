@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Top Tools",
+    "description": "A persistent tab strip at the top of the window: Conversation is pinned first, the other tabs are full-screen tool pages registered by plugins (3D models, knowledge graphs, anything the chat column cannot show). Tabs can be added, closed and dragged; page state survives switching."
+  }
+}
