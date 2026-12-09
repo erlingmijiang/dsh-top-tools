@@ -1,6 +1,6 @@
 {
   "name": "dsh-top-tools",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "DeepSeek Harness 顶部工具台：窗口顶部常驻页签栏加工具页注册表，承载对话栏装不下的全屏功能页。",
   "license": "MIT",
   "type": "module",

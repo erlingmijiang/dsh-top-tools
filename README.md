@@ -95,12 +95,23 @@ dsh-top-tools/
 
 ## 安装 / 卸载
 
-```bash
-# 安装（本地目录，link 进 desktop profile）
-plugin_manager install_bundle target=D:\.dsh\local-plugin\dsh-top-tools
+<!-- dsh-plugin-upload:install:start -->
 
-# 卸载
-plugin_manager remove_bundle target=dsh-top-tools
+从 npm 下载：
+
+```bash
+npm install dsh-top-tools
 ```
 
-装完要**重开 DSH 窗口**（正式版菜单里没有"重新加载页面"，那是开发构建才有的项）。
+在 DSH 中安装并启用（DSH 会通过 npm registry / pnpm 把包装进当前 profile）：
+
+```bash
+plugin_manager install_bundle target="dsh-top-tools"
+plugin_manager set_plugin target="include:dsh-top-tools" enabled=true
+```
+
+安装后如界面未刷新，重开 DSH 窗口或刷新页面。
+
+npm 页面：<https://www.npmjs.com/package/dsh-top-tools>
+
+<!-- dsh-plugin-upload:install:end -->
